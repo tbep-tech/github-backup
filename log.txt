@@ -1,21 +1,18 @@
-Successful archive on 2026-11-22 04:31:14 UTC (incremental)
-Run time: 22.3 mins
-Backed up: 13 of 165 repos
+Successful archive on 2026-11-29 05:04:50 UTC (incremental)
+Run time: 21.8 mins
+Backed up: 10 of 165 repos
 
 Backed up this run:
-  climate-dash                   2026-11-22 04:29:05 UTC
-  fib-dash                       2026-11-22 04:23:49 UTC
-  github-backup                  2026-11-22 04:21:35 UTC
-  obis-example                   2026-11-22 04:30:10 UTC
-  peptools                       2026-11-22 04:18:21 UTC
-  reasonable-assurance-analysis  2026-11-22 04:22:45 UTC
-  seagrasstraining-manu          2026-11-22 04:31:14 UTC
-  seagrasstransect               2026-11-22 04:19:26 UTC
-  seagrasstransect-dash          2026-11-22 04:20:33 UTC
-  Tampa-Bay-Community-Survey     2026-11-22 04:24:53 UTC
-  tbep-refs                      2026-11-22 04:17:12 UTC
-  tbep-tech.github.io            2026-11-22 04:11:08 UTC
-  tbeptools                      2026-11-22 04:14:49 UTC
+  climate-dash                   2026-11-29 05:04:50 UTC
+  fib-dash                       2026-11-29 05:00:13 UTC
+  github-backup                  2026-11-29 04:55:56 UTC
+  habitat-report-card            2026-11-29 04:58:08 UTC
+  reasonable-assurance-analysis  2026-11-29 04:57:03 UTC
+  TBEP_Habitat_Restoration       2026-11-29 04:59:10 UTC
+  tbep-refs                      2026-11-29 04:53:45 UTC
+  tbep-tech.github.io            2026-11-29 04:44:09 UTC
+  wq-static                      2026-11-29 04:52:31 UTC
+  wqtrends                       2026-11-29 04:54:54 UTC
 
 Skipped (unchanged), last backup:
   actionable-science                 2026-09-27 03:58:31 UTC
@@ -60,7 +57,6 @@ Skipped (unchanged), last backup:
   fim-seagrass                       2026-09-27 04:32:13 UTC
   flafs-os-workshop                  2026-09-27 04:21:22 UTC
   gomcon-24                          2026-09-27 05:14:10 UTC
-  habitat-report-card                2026-11-01 03:30:28 UTC
   hmpu-manu                          2026-09-27 04:12:33 UTC
   hmpu-workflow                      2026-09-27 02:58:04 UTC
   hr_lulc_assessment                 2026-09-27 05:48:55 UTC
@@ -68,12 +64,14 @@ Skipped (unchanged), last backup:
   load-estimates                     2026-10-11 03:16:34 UTC
   nekton-dash                        2026-10-18 02:20:53 UTC
   nwqmc-shiny                        2026-09-27 05:33:50 UTC
+  obis-example                       2026-11-22 04:30:11 UTC
   OTB_assess                         2026-09-27 03:04:20 UTC
   otb-chla                           2026-09-27 05:50:00 UTC
   otb-temp                           2026-11-01 03:29:20 UTC
   otbasscap-data                     2026-09-27 05:19:29 UTC
   pep-graphics                       2026-09-27 03:41:17 UTC
   pep-r-training                     2026-09-27 03:37:50 UTC
+  peptools                           2026-11-22 04:18:19 UTC
   philippe-park-wave                 2026-09-27 04:25:40 UTC
   piney-point                        2026-09-27 03:42:27 UTC
   piney-point-analysis               2026-09-27 03:44:54 UTC
@@ -93,6 +91,9 @@ Skipped (unchanged), last backup:
   scallop-search                     2026-09-27 03:28:58 UTC
   seagrass-analysis                  2026-09-27 03:52:57 UTC
   seagrasscoverage-dash              2026-10-04 03:36:47 UTC
+  seagrasstraining-manu              2026-11-22 04:31:15 UTC
+  seagrasstransect                   2026-11-22 04:19:27 UTC
+  seagrasstransect-dash              2026-11-22 04:20:32 UTC
   seagrasstransect-training-dash     2026-09-27 03:55:16 UTC
   seagrasstransect-training-reports  2026-10-11 03:23:21 UTC
   shiny-exercises                    2026-09-27 04:30:06 UTC
@@ -104,6 +105,7 @@ Skipped (unchanged), last backup:
   sso-reporting                      2026-09-27 05:28:24 UTC
   State-of-the-Bay                   2026-09-27 03:27:36 UTC
   swfwmd-r-training                  2026-09-27 06:16:02 UTC
+  Tampa-Bay-Community-Survey         2026-11-22 04:24:54 UTC
   tb-box-model                       2026-09-27 03:46:08 UTC
   tb-hex                             2026-09-27 04:48:20 UTC
   tb-optical-model                   2026-09-27 06:14:58 UTC
@@ -114,7 +116,6 @@ Skipped (unchanged), last backup:
   tbcmp-rainfall-trends              2026-09-27 06:19:10 UTC
   tbcmp-vulnerability                2026-10-04 03:40:13 UTC
   tbcmp-vulnerability-map            2026-10-04 03:41:16 UTC
-  TBEP_Habitat_Restoration           2026-09-27 04:24:38 UTC
   tbep-invasives                     2026-09-27 06:06:50 UTC
   TBEP-NewAPDB                       2026-09-27 05:45:46 UTC
   tbep-os-presentations              2026-09-27 02:46:13 UTC
@@ -126,6 +127,7 @@ Skipped (unchanged), last backup:
   tbepreport                         2026-09-27 06:22:17 UTC
   tbepRSparrow                       2026-09-27 03:20:07 UTC
   tbepRSparrow-control               2026-09-27 03:21:28 UTC
+  tbeptools                          2026-11-22 04:13:52 UTC
   tberf-oyster                       2026-09-27 03:31:18 UTC
   tbev-dash                          2026-09-27 04:47:14 UTC
   tbni-proc                          2026-09-27 03:17:57 UTC
@@ -148,8 +150,6 @@ Skipped (unchanged), last backup:
   wetlands-eval                      2026-09-27 04:43:19 UTC
   wetlands-eval-metadata             2026-09-27 05:02:29 UTC
   wq-dash                            2026-11-08 03:32:28 UTC
-  wq-static                          2026-11-15 04:03:27 UTC
-  wqtrends                           2026-10-18 02:19:46 UTC
   wqtrends-manu                      2026-09-27 03:13:51 UTC
   wqtrends-pres                      2026-09-27 04:27:56 UTC
   wqtrends-synthesis                 2026-09-27 03:40:05 UTC
