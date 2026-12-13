@@ -1,20 +1,20 @@
-Successful archive on 2026-12-06 05:19:37 UTC (incremental)
-Run time: 22.7 mins
+Successful archive on 2026-12-13 11:22:02 UTC (incremental)
+Run time: 27 mins
 Backed up: 12 of 165 repos
 
 Backed up this run:
-  climate-dash                      2026-12-06 05:17:17 UTC
-  fib-dash                          2026-12-06 05:12:29 UTC
-  github-backup                     2026-12-06 05:06:10 UTC
-  habitat-report-card               2026-12-06 05:09:24 UTC
-  reasonable-assurance-analysis     2026-12-06 05:07:18 UTC
-  seagrasstraining-manu             2026-12-06 05:19:37 UTC
-  TBEP_Habitat_Restoration          2026-12-06 05:10:26 UTC
-  tbep-os-presentations             2026-12-06 05:03:52 UTC
-  tbep-refs                         2026-12-06 05:05:08 UTC
-  tbep-tech.github.io               2026-12-06 04:59:03 UTC
-  tbeptools                         2026-12-06 05:02:23 UTC
-  tbnmc-compliance-assessment-2025  2026-12-06 05:18:34 UTC
+  climate-dash                2026-12-13 11:22:02 UTC
+  data-management-sop         2026-12-13 11:11:44 UTC
+  equity-plan-mapping         2026-12-13 11:15:01 UTC
+  equity-tool                 2026-12-13 11:16:04 UTC
+  github-backup               2026-12-13 11:12:46 UTC
+  load-estimates              2026-12-13 11:10:41 UTC
+  Tampa-Bay-Community-Survey  2026-12-13 11:17:07 UTC
+  TBEP_Habitat_Restoration    2026-12-13 11:13:48 UTC
+  tbep-refs                   2026-12-13 11:09:28 UTC
+  tbep-tech.github.io         2026-12-13 10:57:09 UTC
+  wq-dash                     2026-12-13 10:59:15 UTC
+  wq-static                   2026-12-13 11:08:09 UTC
 
 Skipped (unchanged), last backup:
   actionable-science                 2026-09-27 03:58:31 UTC
@@ -43,15 +43,13 @@ Skipped (unchanged), last backup:
   climate-change-indicators          2026-09-27 05:04:39 UTC
   css-styling                        2026-09-27 03:03:14 UTC
   data-management-manu               2026-09-27 03:49:19 UTC
-  data-management-sop                2026-11-08 03:42:55 UTC
   desoto-buoy                        2026-09-27 03:16:54 UTC
   ecoanxiety                         2026-09-27 06:17:04 UTC
   ecometab-r-training                2026-09-27 03:36:46 UTC
   EnvironmentalTwitter               2026-09-27 04:22:26 UTC
-  equity-plan-mapping                2026-09-27 04:26:45 UTC
-  equity-tool                        2026-09-27 04:58:43 UTC
   explore-ass-cap                    2026-09-27 05:57:42 UTC
   extractr                           2026-09-27 05:38:02 UTC
+  fib-dash                           2026-12-06 05:12:31 UTC
   fib-data-assessment                2026-09-27 05:11:55 UTC
   fib-report-card                    2026-09-27 05:20:37 UTC
   fibs-and-hydrology                 2026-09-27 05:16:17 UTC
@@ -59,11 +57,11 @@ Skipped (unchanged), last backup:
   fim-seagrass                       2026-09-27 04:32:13 UTC
   flafs-os-workshop                  2026-09-27 04:21:22 UTC
   gomcon-24                          2026-09-27 05:14:10 UTC
+  habitat-report-card                2026-12-06 05:09:24 UTC
   hmpu-manu                          2026-09-27 04:12:33 UTC
   hmpu-workflow                      2026-09-27 02:58:04 UTC
   hr_lulc_assessment                 2026-09-27 05:48:55 UTC
   landuse-change                     2026-09-27 03:38:53 UTC
-  load-estimates                     2026-10-11 03:16:34 UTC
   nekton-dash                        2026-10-18 02:20:53 UTC
   nwqmc-shiny                        2026-09-27 05:33:50 UTC
   obis-example                       2026-11-22 04:30:11 UTC
@@ -82,6 +80,7 @@ Skipped (unchanged), last backup:
   piney-point-metadata               2026-09-27 03:57:29 UTC
   piney-point-proceedings            2026-09-27 04:03:45 UTC
   pyrodinium-cysts                   2026-09-27 05:44:44 UTC
+  reasonable-assurance-analysis      2026-12-06 05:07:17 UTC
   red-tide-twitter                   2026-09-27 03:33:34 UTC
   restore-gulf                       2026-09-27 03:02:11 UTC
   restore-surveys                    2026-09-27 04:00:37 UTC
@@ -93,6 +92,7 @@ Skipped (unchanged), last backup:
   scallop-search                     2026-09-27 03:28:58 UTC
   seagrass-analysis                  2026-09-27 03:52:57 UTC
   seagrasscoverage-dash              2026-10-04 03:36:47 UTC
+  seagrasstraining-manu              2026-12-06 05:19:39 UTC
   seagrasstransect                   2026-11-22 04:19:27 UTC
   seagrasstransect-dash              2026-11-22 04:20:32 UTC
   seagrasstransect-training-dash     2026-09-27 03:55:16 UTC
@@ -106,7 +106,6 @@ Skipped (unchanged), last backup:
   sso-reporting                      2026-09-27 05:28:24 UTC
   State-of-the-Bay                   2026-09-27 03:27:36 UTC
   swfwmd-r-training                  2026-09-27 06:16:02 UTC
-  Tampa-Bay-Community-Survey         2026-11-22 04:24:54 UTC
   tb-box-model                       2026-09-27 03:46:08 UTC
   tb-hex                             2026-09-27 04:48:20 UTC
   tb-optical-model                   2026-09-27 06:14:58 UTC
@@ -119,6 +118,7 @@ Skipped (unchanged), last backup:
   tbcmp-vulnerability-map            2026-10-04 03:41:16 UTC
   tbep-invasives                     2026-09-27 06:06:50 UTC
   TBEP-NewAPDB                       2026-09-27 05:45:46 UTC
+  tbep-os-presentations              2026-12-06 05:03:35 UTC
   tbep-os-workshop                   2026-09-27 04:17:05 UTC
   tbep-r-training                    2026-09-27 03:08:45 UTC
   tbep-tech.r-universe.dev           2026-09-27 03:43:44 UTC
@@ -127,6 +127,7 @@ Skipped (unchanged), last backup:
   tbepreport                         2026-09-27 06:22:17 UTC
   tbepRSparrow                       2026-09-27 03:20:07 UTC
   tbepRSparrow-control               2026-09-27 03:21:28 UTC
+  tbeptools                          2026-12-06 05:01:36 UTC
   tberf-oyster                       2026-09-27 03:31:18 UTC
   tbev-dash                          2026-09-27 04:47:14 UTC
   tbni-proc                          2026-09-27 03:17:57 UTC
@@ -136,6 +137,7 @@ Skipped (unchanged), last backup:
   tbnmc-compliance-assessment-2022   2026-09-27 04:23:31 UTC
   tbnmc-compliance-assessment-2023   2026-09-27 05:08:25 UTC
   tbnmc-compliance-assessment-2024   2026-09-27 05:29:30 UTC
+  tbnmc-compliance-assessment-2025   2026-12-06 05:18:28 UTC
   TBRTD                              2026-09-27 05:22:49 UTC
   tbshed-locations                   2026-09-27 04:34:18 UTC
   temp-manu                          2026-09-27 04:54:09 UTC
@@ -147,8 +149,6 @@ Skipped (unchanged), last backup:
   website                            2026-09-27 03:30:07 UTC
   wetlands-eval                      2026-09-27 04:43:19 UTC
   wetlands-eval-metadata             2026-09-27 05:02:29 UTC
-  wq-dash                            2026-11-08 03:32:28 UTC
-  wq-static                          2026-11-29 04:50:45 UTC
   wqtrends                           2026-11-29 04:54:51 UTC
   wqtrends-manu                      2026-09-27 03:13:51 UTC
   wqtrends-pres                      2026-09-27 04:27:56 UTC
