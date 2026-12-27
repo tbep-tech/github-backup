@@ -1,20 +1,16 @@
-Successful archive on 2026-12-20 03:18:45 UTC (incremental)
-Run time: 23.1 mins
-Backed up: 12 of 166 repos
+Successful archive on 2026-12-27 03:50:11 UTC (incremental)
+Run time: 12.5 mins
+Backed up: 8 of 166 repos
 
 Backed up this run:
-  climate-dash                       2026-12-20 03:16:41 UTC
-  fib-dash                           2026-12-20 03:10:48 UTC
-  github-backup                      2026-12-20 03:07:31 UTC
-  load-estimates                     2026-12-20 03:05:27 UTC
-  seagrade                           2026-12-20 03:18:45 UTC
-  seagrasstraining-manu              2026-12-20 03:17:43 UTC
-  seagrasstransect-training-reports  2026-12-20 03:09:46 UTC
-  Tampa-Bay-Community-Survey         2026-12-20 03:11:51 UTC
-  tbep-refs                          2026-12-20 03:03:14 UTC
-  tbep-tech.github.io                2026-12-20 02:57:48 UTC
-  tbep-tech.r-universe.dev           2026-12-20 03:06:29 UTC
-  tbeptools                          2026-12-20 03:00:55 UTC
+  climate-dash                       2026-12-27 03:48:05 UTC
+  github-backup                      2026-12-27 03:41:04 UTC
+  seagrade                           2026-12-27 03:50:11 UTC
+  seagrasstraining-manu              2026-12-27 03:49:09 UTC
+  seagrasstransect-training-reports  2026-12-27 03:42:18 UTC
+  Tampa-Bay-Community-Survey         2026-12-27 03:43:21 UTC
+  tbep-refs                          2026-12-27 03:40:03 UTC
+  tbep-tech.github.io                2026-12-27 03:38:45 UTC
 
 Skipped (unchanged), last backup:
   actionable-science                2026-09-27 03:58:31 UTC
@@ -52,6 +48,7 @@ Skipped (unchanged), last backup:
   equity-tool                       2026-12-13 11:16:05 UTC
   explore-ass-cap                   2026-09-27 05:57:42 UTC
   extractr                          2026-09-27 05:38:02 UTC
+  fib-dash                          2026-12-20 03:10:49 UTC
   fib-data-assessment               2026-09-27 05:11:55 UTC
   fib-report-card                   2026-09-27 05:20:37 UTC
   fibs-and-hydrology                2026-09-27 05:16:17 UTC
@@ -64,6 +61,7 @@ Skipped (unchanged), last backup:
   hmpu-workflow                     2026-09-27 02:58:04 UTC
   hr_lulc_assessment                2026-09-27 05:48:55 UTC
   landuse-change                    2026-09-27 03:38:53 UTC
+  load-estimates                    2026-12-20 03:05:23 UTC
   nekton-dash                       2026-10-18 02:20:53 UTC
   nwqmc-shiny                       2026-09-27 05:33:50 UTC
   obis-example                      2026-11-22 04:30:11 UTC
@@ -122,11 +120,13 @@ Skipped (unchanged), last backup:
   tbep-os-presentations             2026-12-06 05:03:35 UTC
   tbep-os-workshop                  2026-09-27 04:17:05 UTC
   tbep-r-training                   2026-09-27 03:08:45 UTC
+  tbep-tech.r-universe.dev          2026-12-20 03:06:31 UTC
   tbepdocker                        2026-11-01 03:27:14 UTC
   tbeploads                         2026-10-25 02:28:42 UTC
   tbepreport                        2026-09-27 06:22:17 UTC
   tbepRSparrow                      2026-09-27 03:20:07 UTC
   tbepRSparrow-control              2026-09-27 03:21:28 UTC
+  tbeptools                         2026-12-20 03:00:12 UTC
   tberf-oyster                      2026-09-27 03:31:18 UTC
   tbev-dash                         2026-09-27 04:47:14 UTC
   tbni-proc                         2026-09-27 03:17:57 UTC
